@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - codebook.html
 
 book:
   title: "SGM Network Study Dataset"
