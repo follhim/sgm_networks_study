@@ -24,7 +24,7 @@ pacman::p_load(tidyverse, haven, labelled)
 
 ### Import Dataset
 ```{r}
-p5_ego_data <- readRDS("work_data/p2_data.Rds")
+p5_ego_data <- readRDS("work_data/p2_1_data.Rds")
 ```
 
 ## Ego Data

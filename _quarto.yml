@@ -10,6 +10,7 @@ book:
     - index.qmd
     - 1_import.qmd
     - 2_ego_var.qmd
+    - 2_1_relid_var.qmd
     - 3_alter_var.qmd
     - 00_news.qmd
   repo-url: https://github.com/follhim/sgm_networks_study
