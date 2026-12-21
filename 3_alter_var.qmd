@@ -403,7 +403,12 @@ memisc::Write(memisc::codebook(p3_ego_data),
 memisc::Write(memisc::codebook(p3_ego_alter_data),
       file = "output_txt/p3_ego_alter_data_codebook.txt")
 
-writexl::write_xlsx(p3_ego_data, "work_data/p3_ego_data.xlsx")
-writexl::write_xlsx(p3_ego_alter_data, "work_data/p3_ego_alter_data.xlsx")
-writexl::write_xlsx(p3_alter_alter_data, "work_data/p3_alter_alter_data.xlsx")
+# egor variable names contain periods (.egoID, .altID, alt_rei_.1, ...), which
+# SAS rewrites on import. Clean them only for the exported files; the .Rds
+# files keep the egor names that the R pipeline depends on.
+source(here("functions/sas_safe_names.R"))
+
+writexl::write_xlsx(sas_safe_names(p3_ego_data), "work_data/p3_ego_data.xlsx")
+writexl::write_xlsx(sas_safe_names(p3_ego_alter_data), "work_data/p3_ego_alter_data.xlsx")
+writexl::write_xlsx(sas_safe_names(p3_alter_alter_data), "work_data/p3_alter_alter_data.xlsx")
 ```
