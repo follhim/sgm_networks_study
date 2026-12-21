@@ -7,6 +7,17 @@ format:
     number-depth: 1
 ---
 
+## 12.21.26
+
+### 2.1: Religious Identity
+-  Moved religious identity out of chapter 2 into its own chapter (`2_1_relid_var.qmd`); saves `work_data/p2_1_data.Rds`, which chapter 3 and the codebook now read
+-  Updated manual codes to `screen/RelID_Coding_122126.xlsx`; `relid_life` now keeps Joiner, Switcher, and Contradiction in addition to Current, Former, and Never
+-  Stored `rel_curr_id`, `rel_past_id`, and `relid_life` as numeric codes with value labels
+-  Export renamed to `external_files/relid_coding.xlsx` (no date; tracked with git) and now includes `internal_id` alongside `responseid`
+
+### 3: Ego Network
+-  Exported .xlsx files now use SAS-safe variable names (`.egoID` → `egoID`, `alt_rei_.1` → `alt_rei_1`) via `functions/sas_safe_names.R`; `.Rds` files keep the egor names
+
 ## 11.24.26
 
 ### 3: Ego Network

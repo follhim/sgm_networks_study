@@ -434,7 +434,7 @@
     "href": "00_news.html",
     "title": "5  Changelog",
     "section": "",
-    "text": "11.24.26",
+    "text": "12.21.26",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Changelog</span>"
     ]
@@ -444,7 +444,7 @@
     "href": "00_news.html#section",
     "title": "5  Changelog",
     "section": "",
-    "text": "3: Ego Network\n\nCorrected alter-alter tie coding (ap1_2–ap9_10): Yes = 1, No = 0, I don’t know / Choose not to respond = NA, so only Yes counts as a tie (previously ~2,400 “I don’t know”/“Choose not to respond” responses were counted as ties)\nChanged tie filter to keep only weight == 1 (mirrors Allyson’s filter(weight == \"Yes\"))\nRemoved blank alters from network calculations, with a check on the number of ties before/after (n_ties_lost); no egos are removed\nCorrected alt_sum to count named (non-blank) alters (0–10); previously it was 10 for everyone\nDensity now uses each network’s own number of possible pairs; NA for egos with fewer than 2 named alters\nNetwork-level measures (components, centrality, centralization) set to NA for egos with fewer than 2 named alters instead of 0 or -Inf; added weights = NA to all centrality calls\nCreated alter-level variables: degree (alt_degree, alt_degree_norm; #13), betweenness (alt_betweenness, alt_betweenness_norm; #15), harmonic closeness (alt_closeness; #16), and local transitivity (alt_transitivity)\nCreated tie-level edge betweenness (aa_edge_betweenness) in the alter-alter data\nSaved alter-alter data (work_data/p3_alter_alter_data.Rds)\nSwitched continuous plots (density, centralization) to histograms",
+    "text": "2.1: Religious Identity\n\nMoved religious identity out of chapter 2 into its own chapter (2_1_relid_var.qmd); saves work_data/p2_1_data.Rds, which chapter 3 and the codebook now read\nUpdated manual codes to screen/RelID_Coding_122126.xlsx; relid_life now keeps Joiner, Switcher, and Contradiction in addition to Current, Former, and Never\nStored rel_curr_id, rel_past_id, and relid_life as numeric codes with value labels\nExport renamed to external_files/relid_coding.xlsx (no date; tracked with git) and now includes internal_id alongside responseid\n\n\n\n3: Ego Network\n\nExported .xlsx files now use SAS-safe variable names (.egoID → egoID, alt_rei_.1 → alt_rei_1) via functions/sas_safe_names.R; .Rds files keep the egor names",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Changelog</span>"
     ]
@@ -453,8 +453,8 @@
     "objectID": "00_news.html#section-1",
     "href": "00_news.html#section-1",
     "title": "5  Changelog",
-    "section": "08.13.26",
-    "text": "08.13.26\n\n3: Ego Network\n\nCorrected variable names\nRemoved redundancy with p3.4_data\nCreated individual datasets and corresponding codebooks",
+    "section": "11.24.26",
+    "text": "11.24.26\n\n3: Ego Network\n\nCorrected alter-alter tie coding (ap1_2–ap9_10): Yes = 1, No = 0, I don’t know / Choose not to respond = NA, so only Yes counts as a tie (previously ~2,400 “I don’t know”/“Choose not to respond” responses were counted as ties)\nChanged tie filter to keep only weight == 1 (mirrors Allyson’s filter(weight == \"Yes\"))\nRemoved blank alters from network calculations, with a check on the number of ties before/after (n_ties_lost); no egos are removed\nCorrected alt_sum to count named (non-blank) alters (0–10); previously it was 10 for everyone\nDensity now uses each network’s own number of possible pairs; NA for egos with fewer than 2 named alters\nNetwork-level measures (components, centrality, centralization) set to NA for egos with fewer than 2 named alters instead of 0 or -Inf; added weights = NA to all centrality calls\nCreated alter-level variables: degree (alt_degree, alt_degree_norm; #13), betweenness (alt_betweenness, alt_betweenness_norm; #15), harmonic closeness (alt_closeness; #16), and local transitivity (alt_transitivity)\nCreated tie-level edge betweenness (aa_edge_betweenness) in the alter-alter data\nSaved alter-alter data (work_data/p3_alter_alter_data.Rds)\nSwitched continuous plots (density, centralization) to histograms",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Changelog</span>"
     ]
@@ -463,8 +463,8 @@
     "objectID": "00_news.html#section-2",
     "href": "00_news.html#section-2",
     "title": "5  Changelog",
-    "section": "07.27.26",
-    "text": "07.27.26\n\n3: Ego Network\n\nCreated component variables\nCreated centrality variables",
+    "section": "08.13.26",
+    "text": "08.13.26\n\n3: Ego Network\n\nCorrected variable names\nRemoved redundancy with p3.4_data\nCreated individual datasets and corresponding codebooks",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Changelog</span>"
     ]
@@ -472,6 +472,16 @@
   {
     "objectID": "00_news.html#section-3",
     "href": "00_news.html#section-3",
+    "title": "5  Changelog",
+    "section": "07.27.26",
+    "text": "07.27.26\n\n3: Ego Network\n\nCreated component variables\nCreated centrality variables",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Changelog</span>"
+    ]
+  },
+  {
+    "objectID": "00_news.html#section-4",
+    "href": "00_news.html#section-4",
     "title": "5  Changelog",
     "section": "07.24.26",
     "text": "07.24.26\n\n3: Ego Network\n\nRemoved non-essential data cleaning\nCreated network density\nCreated total # of alter variable",
